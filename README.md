@@ -66,11 +66,31 @@
 
 SongGPT.net offers AI-powered song generation bots that turn a single line of text into a sung song in various styles and languages. Users can select from pre‑built house bots or create custom bots, edit lyrics for free, and hear the result sung using models like Gemini and ElevenLabs. The service provides multi‑language support, customizable genres, tempos, and vocal styles, with free usage limits and paid credits for extended features. It operates independently of OpenAI and includes tools for batch processing, sharing via private links, and a studio plan for collaborative use.
 
-**Areas:** Company
+**Areas:** Company · AI · Music · Lyrics · Generation
 
 ## songgpt.net on APIs.io
 
 Everything profiled for songgpt.net is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/songgpt-net/](https://apis.io/providers/songgpt-net/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [SongGPT API](https://apis.io/apis/songgpt-net/songgpt-api/) — SongGPT provides AI-powered song generation bots accessible via a web interface. Users can select or build bots, edit lyrics, and hear songs sung.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [songgpt.net Domain Security](https://apis.io/security/songgpt-net/songgpt-net-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [songgpt.net Plans Pricing](https://apis.io/plans/songgpt-net/songgpt-net-plans-pricing/)
 
 ## Where to find this API
 
@@ -86,7 +106,47 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/songgpt-net/](https://apis.io/providers/songgpt-net/).
+**Kin Score 23.4** — emerging · rubric 0.27.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 26.2 |
+| Access clarity | 60.0 |
+
+**Agent readiness 21.8** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 18.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/songgpt-net/](https://apis.io/providers/songgpt-net/).
 
 ## How this profile is made
 
